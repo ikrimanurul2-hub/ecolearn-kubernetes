@@ -1,0 +1,16 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: ecolearn-ingress
+spec:
+  rules:
+    - host: ecolearn.local
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: ecolearn-service
+                port:
+                  number: 80

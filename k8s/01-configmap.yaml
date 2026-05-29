@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ecolearn-config
+data:
+  APP_TITLE: "EcoLearn SDGs"
+  SDG_THEME: "SDG 4 Pendidikan Berkualitas dan SDG 13 Penanganan Perubahan Iklim"

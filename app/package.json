@@ -1,0 +1,12 @@
+{
+  "name": "ecolearn-sdgs",
+  "version": "1.0.0",
+  "description": "Aplikasi edukasi SDGs untuk proyek Kubernetes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
